@@ -1,0 +1,4 @@
+package com.trackwise.trackwise.dto;
+
+public record RegisterRequest(String name, String email, String password) {
+}
